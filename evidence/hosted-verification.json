@@ -1,0 +1,35 @@
+{
+  "date": "2026-11-30",
+  "repository": "https://github.com/AJaysAIk/credit-decision-lab",
+  "code_commit": "d44b7b00e68469f6ae4fdc4fc63d093ff32766d9",
+  "run_url": "https://github.com/AJaysAIk/credit-decision-lab/actions/runs/46491489497",
+  "run_id": 46491489497,
+  "final_attempt": 2,
+  "conclusion": "success",
+  "jobs": [
+    {
+      "name": "reproduce (3.12)",
+      "conclusion": "success",
+      "tests_passed": 66,
+      "tests_failed": 0,
+      "tests_skipped": 0,
+      "numerical_reproduction": "20 public metric comparisons, synthetic policy/bookings/NPVs and fraud counts passed",
+      "http_smoke": "passed"
+    },
+    {
+      "name": "reproduce (3.13)",
+      "conclusion": "success",
+      "tests_passed": 66,
+      "tests_failed": 0,
+      "tests_skipped": 0,
+      "numerical_reproduction": "20 public metric comparisons, synthetic policy/bookings/NPVs and fraud counts passed",
+      "http_smoke": "passed"
+    },
+    {
+      "name": "publish",
+      "conclusion": "success",
+      "url": "https://ajaysaik.github.io/credit-decision-lab/"
+    }
+  ],
+  "deployment_note": "First Pages attempt did not see the newly uploaded artifact; a failed-job retry succeeded without changing the tested source."
+}

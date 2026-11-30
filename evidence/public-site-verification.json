@@ -1,0 +1,26 @@
+{
+  "date": "2026-11-30",
+  "checks": [
+    {
+      "url": "https://ajaysaik.github.io/credit-decision-lab/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "04ab0b73d7c6ad38bbc9e6cf0144d307aa34f7b704dfe12f20b6cf7b2557af06",
+      "matches_recorded_local_output": true
+    },
+    {
+      "url": "https://ajaysaik.github.io/credit-decision-lab/Decision_Memo.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "sha256": "3486d86eca0dae8c2b39475a81273226564bb3a4182642da673339b22a1af08a",
+      "matches_recorded_local_output": true
+    },
+    {
+      "url": "https://ajaysaik.github.io/credit-decision-lab/summary.json",
+      "http_status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "sha256": "0804604e1bc1b99b8ed1a10de0fe07a72b0a89ba74019f3046a0feab1386633e",
+      "matches_recorded_local_output": true
+    }
+  ]
+}

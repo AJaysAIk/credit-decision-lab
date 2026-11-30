@@ -11,6 +11,19 @@
   "numerical_reproduction": "fresh process passed; 20 public-model metric comparisons plus synthetic policy/bookings/NPVs and fraud counts",
   "real_http": "health/report/scenario passed; NPV 39.075152162187614 and 15 cash-flow periods",
   "browser_ui": "verified default-PD 10% gives \u00a339.08; changing to 20% gives -\u00a3109.97",
-  "hosted_ci": "not yet run",
-  "public_deployment": "not yet published"
+  "hosted_ci": {
+    "status": "passed",
+    "python": [
+      "3.12",
+      "3.13"
+    ],
+    "run_url": "https://github.com/AJaysAIk/credit-decision-lab/actions/runs/46491489497",
+    "tests_per_environment": 66,
+    "code_commit": "d44b7b00e68469f6ae4fdc4fc63d093ff32766d9"
+  },
+  "public_deployment": {
+    "status": "published and verified",
+    "url": "https://ajaysaik.github.io/credit-decision-lab/",
+    "content_matches_local": true
+  }
 }
