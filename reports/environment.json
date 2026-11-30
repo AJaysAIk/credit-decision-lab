@@ -1,0 +1,16 @@
+{
+  "python": "3.12.14",
+  "platform": "macOS-15.6.1-arm64-arm-64bit",
+  "seeds": [
+    20261130,
+    42,
+    79,
+    100,
+    200,
+    300,
+    400,
+    55,
+    91
+  ],
+  "data_sha256": "7bc164de551f28e6bfd073ba06cd5a02f9f03f0601b72dfdf91c2a5ee723c1fd"
+}

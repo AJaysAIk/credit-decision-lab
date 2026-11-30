@@ -1,0 +1,186 @@
+{
+  "selected_by": "validation log loss, tie-broken by model name",
+  "selected": "hist_gradient_boosting_sigmoid",
+  "validation_metrics": {
+    "prior": {
+      "roc_auc": 0.5,
+      "average_precision": 0.21938518394087014,
+      "brier": 0.17125712913964933,
+      "log_loss": 0.5261339901967602,
+      "observed_rate": 0.21938518394087014,
+      "predicted_rate": 0.2180420042996527
+    },
+    "logistic": {
+      "roc_auc": 0.7492672576718797,
+      "average_precision": 0.520247111735439,
+      "brier": 0.1397741568690239,
+      "log_loss": 0.4469048501548114,
+      "observed_rate": 0.21938518394087014,
+      "predicted_rate": 0.21218768769006374
+    },
+    "logistic_sigmoid": {
+      "roc_auc": 0.7492672576718797,
+      "average_precision": 0.520247111735439,
+      "brier": 0.1397160240918231,
+      "log_loss": 0.4468167038959323,
+      "observed_rate": 0.21938518394087014,
+      "predicted_rate": 0.2199551469180116
+    },
+    "hist_gradient_boosting": {
+      "roc_auc": 0.7838373058282262,
+      "average_precision": 0.5640690595432231,
+      "brier": 0.13061421264401182,
+      "log_loss": 0.42024847021560097,
+      "observed_rate": 0.21938518394087014,
+      "predicted_rate": 0.21227912501244192
+    },
+    "hist_gradient_boosting_sigmoid": {
+      "roc_auc": 0.7838373058282262,
+      "average_precision": 0.5640690595432231,
+      "brier": 0.13057943551794962,
+      "log_loss": 0.4201024117022244,
+      "observed_rate": 0.21938518394087014,
+      "predicted_rate": 0.2194711191313904
+    }
+  },
+  "test_metrics": {
+    "prior": {
+      "roc_auc": 0.5,
+      "average_precision": 0.2276340267207847,
+      "brier": 0.17590878349379327,
+      "log_loss": 0.5366686970260607,
+      "observed_rate": 0.2276340267207847,
+      "predicted_rate": 0.21804200429965273
+    },
+    "logistic": {
+      "roc_auc": 0.7305397822937405,
+      "average_precision": 0.4861371783065922,
+      "brier": 0.14921036017488254,
+      "log_loss": 0.46989903937082567,
+      "observed_rate": 0.2276340267207847,
+      "predicted_rate": 0.21359331125608744
+    },
+    "logistic_sigmoid": {
+      "roc_auc": 0.7305397822937405,
+      "average_precision": 0.4861371783065922,
+      "brier": 0.14903211286368484,
+      "log_loss": 0.4692743736949096,
+      "observed_rate": 0.2276340267207847,
+      "predicted_rate": 0.22136804892755316
+    },
+    "hist_gradient_boosting": {
+      "roc_auc": 0.7660911129685114,
+      "average_precision": 0.5442360104123856,
+      "brier": 0.1399648441843302,
+      "log_loss": 0.44500153278775284,
+      "observed_rate": 0.2276340267207847,
+      "predicted_rate": 0.2128470176712062
+    },
+    "hist_gradient_boosting_sigmoid": {
+      "roc_auc": 0.7660911129685114,
+      "average_precision": 0.5442360104123856,
+      "brier": 0.1398071709223299,
+      "log_loss": 0.44424789193909325,
+      "observed_rate": 0.2276340267207847,
+      "predicted_rate": 0.22007236038656666
+    }
+  },
+  "target_horizon": "next-month default payment, not lifetime or annual PD",
+  "test_reused_for_selection": false,
+  "excluded_predictors": [
+    "ID",
+    "SEX",
+    "EDUCATION",
+    "MARRIAGE",
+    "AGE"
+  ],
+  "features": [
+    "LIMIT_BAL",
+    "PAY_0",
+    "PAY_2",
+    "PAY_3",
+    "PAY_4",
+    "PAY_5",
+    "PAY_6",
+    "BILL_AMT1",
+    "BILL_AMT2",
+    "BILL_AMT3",
+    "BILL_AMT4",
+    "BILL_AMT5",
+    "BILL_AMT6",
+    "PAY_AMT1",
+    "PAY_AMT2",
+    "PAY_AMT3",
+    "PAY_AMT4",
+    "PAY_AMT5",
+    "PAY_AMT6"
+  ],
+  "grouping": "identical model-input vectors, target ignored",
+  "partitions": {
+    "train": {
+      "rows": 12094,
+      "positive_rate": 0.21804200429965273,
+      "id_sha256": "c5dec4a98019fdb6527cc03599fb3d63fb62224af829f61ae06b3bd7dc0d656b"
+    },
+    "calibration": {
+      "rows": 6040,
+      "positive_rate": 0.2230132450331126,
+      "id_sha256": "988401ca60e682a5ac20d324abab18fd3daa1dcb202b5f29113b226a7d0ed748"
+    },
+    "validation": {
+      "rows": 5953,
+      "positive_rate": 0.21938518394087014,
+      "id_sha256": "da119a90634f8bcd0bdd66e88e359dd8ca31afa7f7f36eff349d9e9fa60da2be"
+    },
+    "test": {
+      "rows": 5913,
+      "positive_rate": 0.2276340267207847,
+      "id_sha256": "a55d6eaa54ff733e1c675f4cd3015c9be848d40b1821fb95fe16dc5086c140d9"
+    }
+  },
+  "total_rows": 30000,
+  "unique_feature_groups": 29183,
+  "bootstrap_vs_prior": {
+    "mean_brier_improvement": 0.03610161257146341,
+    "percentile_95_interval": [
+      0.03162567603254866,
+      0.04075383278325283
+    ],
+    "draws": 400,
+    "unit": "held-out row; excludes training/split uncertainty"
+  },
+  "exploratory_association": {
+    "delayed_default_and_nondefault": [
+      439,
+      195
+    ],
+    "other_default_and_nondefault": [
+      907,
+      4372
+    ],
+    "delayed_default_rate": 0.692429022082019,
+    "other_default_rate": 0.17181284334154195,
+    "risk_difference": 0.520616178740477,
+    "odds_ratio": 10.851824838153394,
+    "two_sided_fisher_p": 7.080716026487553e-158,
+    "hypothesis": "Next-month default is associated with current PAY_0 >= 2",
+    "scope": "single exploratory historical holdout association; no causal interpretation"
+  },
+  "group_audit": [
+    {
+      "audit_group": "source_SEX_code_1",
+      "n": 2383,
+      "observed_rate": 0.2463281577843055,
+      "predicted_rate": 0.23397196706503104,
+      "brier": 0.14568885602796428
+    },
+    {
+      "audit_group": "source_SEX_code_2",
+      "n": 3530,
+      "observed_rate": 0.215014164305949,
+      "predicted_rate": 0.2106891414871954,
+      "brier": 0.13583661692609003
+    }
+  ],
+  "audit_limit": "Demographic exclusion does not remove proxies or establish fairness."
+}

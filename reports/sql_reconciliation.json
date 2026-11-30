@@ -1,0 +1,45 @@
+{
+  "portfolio": [
+    {
+      "applications": 6000,
+      "approved": 5209,
+      "booked": 2589,
+      "candidate_npv": 738432.9342843854,
+      "baseline_npv": 350017.3385459814,
+      "gain_per_applicant": 64.73593262306734
+    }
+  ],
+  "calibration_bands": [
+    {
+      "risk_band": "(-0.001, 0.1]",
+      "records": 1655,
+      "observed_default_rate": 0.08036253776435046,
+      "mean_predicted_pd": 0.0663909102684119
+    },
+    {
+      "risk_band": "(0.1, 0.2]",
+      "records": 2228,
+      "observed_default_rate": 0.14631956912028726,
+      "mean_predicted_pd": 0.14195934138678232
+    },
+    {
+      "risk_band": "(0.2, 0.4]",
+      "records": 1112,
+      "observed_default_rate": 0.28507194244604317,
+      "mean_predicted_pd": 0.2730303086670282
+    },
+    {
+      "risk_band": "(0.4, 1.0]",
+      "records": 918,
+      "observed_default_rate": 0.6209150326797386,
+      "mean_predicted_pd": 0.622566225080676
+    }
+  ],
+  "data_integrity": [
+    {
+      "duplicate_ids": 0,
+      "impossible_bookings": 0,
+      "invalid_pd": 0
+    }
+  ]
+}

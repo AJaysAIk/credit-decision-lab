@@ -1,0 +1,80 @@
+name: Credit data and economics checks
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+concurrency:
+  group: credit-lab-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  reproduce:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ['3.12','3.13']
+    env:
+      LOKY_MAX_CPU_COUNT: '2'
+      OMP_NUM_THREADS: '2'
+      MPLCONFIGDIR: /tmp/creditlab-matplotlib
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: pip install -r requirements.lock && pip install --no-deps -e .
+      - run: ruff check . && ruff format --check .
+      - run: pytest -q --tb=short --junitxml=tests.xml
+      - run: python -m creditlab run --output reports-rerun
+      - run: python scripts/verify_reproduction.py reports reports-rerun
+      - name: Verify actual HTTP API
+        run: |
+          CREDITLAB_REPORT="$PWD/reports-rerun/report.html" uvicorn creditlab.api:create_app --factory --host 127.0.0.1 --port 8000 > api.log 2>&1 &
+          SERVER_PID=$!
+          trap 'kill "$SERVER_PID" 2>/dev/null || true' EXIT
+          for i in $(seq 1 30); do
+            if curl --fail --silent http://127.0.0.1:8000/health > /dev/null; then break; fi
+            sleep 1
+          done
+          python scripts/http_smoke.py http://127.0.0.1:8000
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: credit-evidence-${{ matrix.python }}
+          path: |
+            tests.xml
+            reports-rerun/summary.json
+            reports-rerun/reproduction_verification.json
+            reports-rerun/Decision_Memo.pdf
+            api.log
+
+  publish:
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    needs: reproduce
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/configure-pages@v5
+      - name: Prepare verified report
+        run: |
+          mkdir site
+          cp reports/report.html site/index.html
+          cp reports/Decision_Memo.pdf site/Decision_Memo.pdf
+          cp reports/summary.json site/summary.json
+          touch site/.nojekyll
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: site
+      - uses: actions/deploy-pages@v4
+        id: deployment

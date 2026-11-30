@@ -1,0 +1,442 @@
+{
+  "public_credit_benchmark": {
+    "selected_by": "validation log loss, tie-broken by model name",
+    "selected": "hist_gradient_boosting_sigmoid",
+    "validation_metrics": {
+      "prior": {
+        "roc_auc": 0.5,
+        "average_precision": 0.21938518394087014,
+        "brier": 0.17125712913964933,
+        "log_loss": 0.5261339901967602,
+        "observed_rate": 0.21938518394087014,
+        "predicted_rate": 0.2180420042996527
+      },
+      "logistic": {
+        "roc_auc": 0.7492672576718797,
+        "average_precision": 0.520247111735439,
+        "brier": 0.1397741568690239,
+        "log_loss": 0.4469048501548114,
+        "observed_rate": 0.21938518394087014,
+        "predicted_rate": 0.21218768769006374
+      },
+      "logistic_sigmoid": {
+        "roc_auc": 0.7492672576718797,
+        "average_precision": 0.520247111735439,
+        "brier": 0.1397160240918231,
+        "log_loss": 0.4468167038959323,
+        "observed_rate": 0.21938518394087014,
+        "predicted_rate": 0.2199551469180116
+      },
+      "hist_gradient_boosting": {
+        "roc_auc": 0.7838373058282262,
+        "average_precision": 0.5640690595432231,
+        "brier": 0.13061421264401182,
+        "log_loss": 0.42024847021560097,
+        "observed_rate": 0.21938518394087014,
+        "predicted_rate": 0.21227912501244192
+      },
+      "hist_gradient_boosting_sigmoid": {
+        "roc_auc": 0.7838373058282262,
+        "average_precision": 0.5640690595432231,
+        "brier": 0.13057943551794962,
+        "log_loss": 0.4201024117022244,
+        "observed_rate": 0.21938518394087014,
+        "predicted_rate": 0.2194711191313904
+      }
+    },
+    "test_metrics": {
+      "prior": {
+        "roc_auc": 0.5,
+        "average_precision": 0.2276340267207847,
+        "brier": 0.17590878349379327,
+        "log_loss": 0.5366686970260607,
+        "observed_rate": 0.2276340267207847,
+        "predicted_rate": 0.21804200429965273
+      },
+      "logistic": {
+        "roc_auc": 0.7305397822937405,
+        "average_precision": 0.4861371783065922,
+        "brier": 0.14921036017488254,
+        "log_loss": 0.46989903937082567,
+        "observed_rate": 0.2276340267207847,
+        "predicted_rate": 0.21359331125608744
+      },
+      "logistic_sigmoid": {
+        "roc_auc": 0.7305397822937405,
+        "average_precision": 0.4861371783065922,
+        "brier": 0.14903211286368484,
+        "log_loss": 0.4692743736949096,
+        "observed_rate": 0.2276340267207847,
+        "predicted_rate": 0.22136804892755316
+      },
+      "hist_gradient_boosting": {
+        "roc_auc": 0.7660911129685114,
+        "average_precision": 0.5442360104123856,
+        "brier": 0.1399648441843302,
+        "log_loss": 0.44500153278775284,
+        "observed_rate": 0.2276340267207847,
+        "predicted_rate": 0.2128470176712062
+      },
+      "hist_gradient_boosting_sigmoid": {
+        "roc_auc": 0.7660911129685114,
+        "average_precision": 0.5442360104123856,
+        "brier": 0.1398071709223299,
+        "log_loss": 0.44424789193909325,
+        "observed_rate": 0.2276340267207847,
+        "predicted_rate": 0.22007236038656666
+      }
+    },
+    "target_horizon": "next-month default payment, not lifetime or annual PD",
+    "test_reused_for_selection": false,
+    "excluded_predictors": [
+      "ID",
+      "SEX",
+      "EDUCATION",
+      "MARRIAGE",
+      "AGE"
+    ],
+    "features": [
+      "LIMIT_BAL",
+      "PAY_0",
+      "PAY_2",
+      "PAY_3",
+      "PAY_4",
+      "PAY_5",
+      "PAY_6",
+      "BILL_AMT1",
+      "BILL_AMT2",
+      "BILL_AMT3",
+      "BILL_AMT4",
+      "BILL_AMT5",
+      "BILL_AMT6",
+      "PAY_AMT1",
+      "PAY_AMT2",
+      "PAY_AMT3",
+      "PAY_AMT4",
+      "PAY_AMT5",
+      "PAY_AMT6"
+    ],
+    "grouping": "identical model-input vectors, target ignored",
+    "partitions": {
+      "train": {
+        "rows": 12094,
+        "positive_rate": 0.21804200429965273,
+        "id_sha256": "c5dec4a98019fdb6527cc03599fb3d63fb62224af829f61ae06b3bd7dc0d656b"
+      },
+      "calibration": {
+        "rows": 6040,
+        "positive_rate": 0.2230132450331126,
+        "id_sha256": "988401ca60e682a5ac20d324abab18fd3daa1dcb202b5f29113b226a7d0ed748"
+      },
+      "validation": {
+        "rows": 5953,
+        "positive_rate": 0.21938518394087014,
+        "id_sha256": "da119a90634f8bcd0bdd66e88e359dd8ca31afa7f7f36eff349d9e9fa60da2be"
+      },
+      "test": {
+        "rows": 5913,
+        "positive_rate": 0.2276340267207847,
+        "id_sha256": "a55d6eaa54ff733e1c675f4cd3015c9be848d40b1821fb95fe16dc5086c140d9"
+      }
+    },
+    "total_rows": 30000,
+    "unique_feature_groups": 29183,
+    "bootstrap_vs_prior": {
+      "mean_brier_improvement": 0.03610161257146341,
+      "percentile_95_interval": [
+        0.03162567603254866,
+        0.04075383278325283
+      ],
+      "draws": 400,
+      "unit": "held-out row; excludes training/split uncertainty"
+    },
+    "exploratory_association": {
+      "delayed_default_and_nondefault": [
+        439,
+        195
+      ],
+      "other_default_and_nondefault": [
+        907,
+        4372
+      ],
+      "delayed_default_rate": 0.692429022082019,
+      "other_default_rate": 0.17181284334154195,
+      "risk_difference": 0.520616178740477,
+      "odds_ratio": 10.851824838153394,
+      "two_sided_fisher_p": 7.080716026487553e-158,
+      "hypothesis": "Next-month default is associated with current PAY_0 >= 2",
+      "scope": "single exploratory historical holdout association; no causal interpretation"
+    },
+    "group_audit": [
+      {
+        "audit_group": "source_SEX_code_1",
+        "n": 2383,
+        "observed_rate": 0.2463281577843055,
+        "predicted_rate": 0.23397196706503104,
+        "brier": 0.14568885602796428
+      },
+      {
+        "audit_group": "source_SEX_code_2",
+        "n": 3530,
+        "observed_rate": 0.215014164305949,
+        "predicted_rate": 0.2106891414871954,
+        "brier": 0.13583661692609003
+      }
+    ],
+    "audit_limit": "Demographic exclusion does not remove proxies or establish fairness."
+  },
+  "synthetic_lending_case": {
+    "selected_policy": {
+      "nominal_annual_rate": 0.36,
+      "principal_cap": 5000.0,
+      "pd_cutoff": 0.25,
+      "minimum_expected_npv": 20
+    },
+    "baseline_policy": {
+      "nominal_annual_rate": 0.24,
+      "principal_cap": 5000,
+      "pd_cutoff": 0.15,
+      "minimum_expected_npv": 20
+    },
+    "selection_partition": "synthetic validation seed 300; maximise model-expected NPV",
+    "grid_candidates": 48,
+    "test_applicants": 6000,
+    "training_sizes": {
+      "train": 10000,
+      "calibration": 4000,
+      "validation": 4000,
+      "test": 6000
+    },
+    "synthetic_model_test": {
+      "roc_auc": 0.7728889010335234,
+      "average_precision": 0.324940835757266,
+      "brier": 0.09069981254857809,
+      "log_loss": 0.3078678910776288,
+      "observed_rate": 0.11616666666666667,
+      "predicted_rate": 0.10689973836472552
+    },
+    "selected_test": {
+      "nominal_annual_rate": 0.36,
+      "principal_cap": 5000.0,
+      "pd_cutoff": 0.25,
+      "minimum_expected_npv": 20,
+      "applicants": 6000,
+      "approved": 5209,
+      "booked": 2589,
+      "approval_rate": 0.8681666666666666,
+      "booked_rate": 0.4315,
+      "expected_npv": 796377.6904464903,
+      "realised_npv": 738432.9342843855,
+      "npv_per_applicant": 123.07215571406425,
+      "median_npv_per_applicant": 0.0,
+      "npv_p05": 0.0,
+      "npv_p95": 697.9068511439914,
+      "npv_per_booked": 285.21936434313847,
+      "default_rate_booked": 0.08536114329857088,
+      "mean_principal_booked": 3314.285227925798,
+      "median_principal_booked": 3367.8705391724543
+    },
+    "baseline_test": {
+      "nominal_annual_rate": 0.24,
+      "principal_cap": 5000,
+      "pd_cutoff": 0.15,
+      "minimum_expected_npv": 20,
+      "applicants": 6000,
+      "approved": 3600,
+      "booked": 2533,
+      "approval_rate": 0.6,
+      "booked_rate": 0.4221666666666667,
+      "expected_npv": 380448.016067252,
+      "realised_npv": 350017.3385459814,
+      "npv_per_applicant": 58.336223090996896,
+      "median_npv_per_applicant": 0.0,
+      "npv_p05": 0.0,
+      "npv_p95": 360.2302567633607,
+      "npv_per_booked": 138.18292086300093,
+      "default_rate_booked": 0.05408606395578366,
+      "mean_principal_booked": 3582.6840553893207,
+      "median_principal_booked": 3643.0295286915552
+    },
+    "naive_reference_test": {
+      "nominal_annual_rate": 0.24,
+      "principal_cap": 5000,
+      "pd_cutoff": 1.0,
+      "minimum_expected_npv": -1000000000.0,
+      "applicants": 6000,
+      "approved": 6000,
+      "booked": 4393,
+      "approval_rate": 1.0,
+      "booked_rate": 0.7321666666666666,
+      "expected_npv": 130501.35450876989,
+      "realised_npv": 48630.27279381212,
+      "npv_per_applicant": 8.105045465635353,
+      "median_npv_per_applicant": 105.64878189426516,
+      "npv_p05": -1066.7231970482944,
+      "npv_p95": 360.2302567633607,
+      "npv_per_booked": 11.069946003599389,
+      "default_rate_booked": 0.11973594354655133,
+      "mean_principal_booked": 3264.5010629216845,
+      "median_principal_booked": 3312.811815339845
+    },
+    "paired_gain_interval": {
+      "mean_delta_per_applicant": 64.73593262306734,
+      "percentile_95_interval": [
+        55.54568291376681,
+        73.1557902892868
+      ],
+      "draws": 600,
+      "scope": "synthetic bootstrap conditional on simulator/model/policies; not UK revenue"
+    },
+    "assumptions": {
+      "term_months": 12,
+      "annual_discount": 0.08,
+      "recovery_rate": 0.2,
+      "recovery_lag": 2,
+      "acquisition_cost": 60,
+      "monthly_service_cost": 2
+    },
+    "price_and_limit_response": "Assumed sigmoid take-up; not estimated from UCI or UK customers",
+    "currency": "illustrative GBP; no Taiwan-dollar conversion",
+    "boundary_solution": true,
+    "stress": [
+      {
+        "scenario": "base",
+        "hazard_multiplier": 1.0,
+        "recovery_rate": 0.2,
+        "annual_discount": 0.08,
+        "competitor_nominal_rate": 0.24,
+        "new_business_reunderwritten_npv": 738432.9342843855,
+        "new_business_approval_rate": 0.8681666666666666,
+        "frozen_original_book_npv": 738432.9342843855,
+        "scope": "assumed scenario, not an empirical macroeconomic forecast"
+      },
+      {
+        "scenario": "higher_defaults",
+        "hazard_multiplier": 1.5,
+        "recovery_rate": 0.2,
+        "annual_discount": 0.08,
+        "competitor_nominal_rate": 0.24,
+        "new_business_reunderwritten_npv": 617079.3961403142,
+        "new_business_approval_rate": 0.7545,
+        "frozen_original_book_npv": 576028.855839791,
+        "scope": "assumed scenario, not an empirical macroeconomic forecast"
+      },
+      {
+        "scenario": "recession_assumption",
+        "hazard_multiplier": 2.0,
+        "recovery_rate": 0.1,
+        "annual_discount": 0.12,
+        "competitor_nominal_rate": 0.24,
+        "new_business_reunderwritten_npv": 361069.671360951,
+        "new_business_approval_rate": 0.5745,
+        "frozen_original_book_npv": 172441.9258874767,
+        "scope": "assumed scenario, not an empirical macroeconomic forecast"
+      },
+      {
+        "scenario": "cheaper_competitor",
+        "hazard_multiplier": 1.0,
+        "recovery_rate": 0.2,
+        "annual_discount": 0.08,
+        "competitor_nominal_rate": 0.18,
+        "new_business_reunderwritten_npv": 560784.8573837604,
+        "new_business_approval_rate": 0.8681666666666666,
+        "frozen_original_book_npv": 738432.9342843855,
+        "scope": "assumed scenario, not an empirical macroeconomic forecast"
+      }
+    ],
+    "break_even_pd": [
+      {
+        "principal": 3000,
+        "nominal_annual_rate": 0.0,
+        "break_even_annual_pd": null
+      },
+      {
+        "principal": 3000,
+        "nominal_annual_rate": 0.12,
+        "break_even_annual_pd": null
+      },
+      {
+        "principal": 3000,
+        "nominal_annual_rate": 0.18,
+        "break_even_annual_pd": 0.06057103532091017
+      },
+      {
+        "principal": 3000,
+        "nominal_annual_rate": 0.24,
+        "break_even_annual_pd": 0.12658132127928995
+      },
+      {
+        "principal": 3000,
+        "nominal_annual_rate": 0.3,
+        "break_even_annual_pd": 0.18757708821095964
+      },
+      {
+        "principal": 3000,
+        "nominal_annual_rate": 0.36,
+        "break_even_annual_pd": 0.24396777010294735
+      }
+    ],
+    "drift_injection": {
+      "risk_score_psi": 1.310329763515869,
+      "mean_prediction_before": 0.10689973836472552,
+      "mean_prediction_after": 0.14697505964268723,
+      "scope": "synthetic covariate shift; no claim of measured future accuracy"
+    }
+  },
+  "synthetic_fraud_case": {
+    "cases": 2000,
+    "true_positives": 112,
+    "false_positives": 94,
+    "false_negatives": 17,
+    "true_negatives": 1777,
+    "precision": 0.5436893203883495,
+    "recall": 0.8682170542635659,
+    "review_rate": 0.103,
+    "scope": "seeded synthetic review signals, not proof of fraud or production performance"
+  },
+  "sql_checks": {
+    "portfolio": [
+      {
+        "applications": 6000,
+        "approved": 5209,
+        "booked": 2589,
+        "candidate_npv": 738432.9342843854,
+        "baseline_npv": 350017.3385459814,
+        "gain_per_applicant": 64.73593262306734
+      }
+    ],
+    "calibration_bands": [
+      {
+        "risk_band": "(-0.001, 0.1]",
+        "records": 1655,
+        "observed_default_rate": 0.08036253776435046,
+        "mean_predicted_pd": 0.0663909102684119
+      },
+      {
+        "risk_band": "(0.1, 0.2]",
+        "records": 2228,
+        "observed_default_rate": 0.14631956912028726,
+        "mean_predicted_pd": 0.14195934138678232
+      },
+      {
+        "risk_band": "(0.2, 0.4]",
+        "records": 1112,
+        "observed_default_rate": 0.28507194244604317,
+        "mean_predicted_pd": 0.2730303086670282
+      },
+      {
+        "risk_band": "(0.4, 1.0]",
+        "records": 918,
+        "observed_default_rate": 0.6209150326797386,
+        "mean_predicted_pd": 0.622566225080676
+      }
+    ],
+    "data_integrity": [
+      {
+        "duplicate_ids": 0,
+        "impossible_bookings": 0,
+        "invalid_pd": 0
+      }
+    ]
+  }
+}

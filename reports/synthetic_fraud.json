@@ -1,0 +1,11 @@
+{
+  "cases": 2000,
+  "true_positives": 112,
+  "false_positives": 94,
+  "false_negatives": 17,
+  "true_negatives": 1777,
+  "precision": 0.5436893203883495,
+  "recall": 0.8682170542635659,
+  "review_rate": 0.103,
+  "scope": "seeded synthetic review signals, not proof of fraud or production performance"
+}

@@ -1,0 +1,16 @@
+.venv/
+.env
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+*.log
+build/
+dist/
+reports-rerun/
+*.sqlite
+
+
+.matplotlib-cache/
+site/
+.coverage

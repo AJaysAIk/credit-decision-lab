@@ -1,0 +1,169 @@
+{
+  "status": "passed",
+  "public_metric_comparisons": [
+    {
+      "track": "public",
+      "model": "prior",
+      "metric": "roc_auc",
+      "reference": 0.5,
+      "rerun": 0.5,
+      "absolute_tolerance": 0.001
+    },
+    {
+      "track": "public",
+      "model": "prior",
+      "metric": "average_precision",
+      "reference": 0.2276340267207847,
+      "rerun": 0.2276340267207847,
+      "absolute_tolerance": 0.001
+    },
+    {
+      "track": "public",
+      "model": "prior",
+      "metric": "brier",
+      "reference": 0.17590878349379327,
+      "rerun": 0.17590878349379327,
+      "absolute_tolerance": 0.0001
+    },
+    {
+      "track": "public",
+      "model": "prior",
+      "metric": "log_loss",
+      "reference": 0.5366686970260607,
+      "rerun": 0.5366686970260607,
+      "absolute_tolerance": 0.0001
+    },
+    {
+      "track": "public",
+      "model": "logistic",
+      "metric": "roc_auc",
+      "reference": 0.7305397822937405,
+      "rerun": 0.7305397822937405,
+      "absolute_tolerance": 0.001
+    },
+    {
+      "track": "public",
+      "model": "logistic",
+      "metric": "average_precision",
+      "reference": 0.4861371783065922,
+      "rerun": 0.4861371783065922,
+      "absolute_tolerance": 0.001
+    },
+    {
+      "track": "public",
+      "model": "logistic",
+      "metric": "brier",
+      "reference": 0.14921036017488254,
+      "rerun": 0.14921036017488254,
+      "absolute_tolerance": 0.0001
+    },
+    {
+      "track": "public",
+      "model": "logistic",
+      "metric": "log_loss",
+      "reference": 0.46989903937082567,
+      "rerun": 0.46989903937082567,
+      "absolute_tolerance": 0.0001
+    },
+    {
+      "track": "public",
+      "model": "logistic_sigmoid",
+      "metric": "roc_auc",
+      "reference": 0.7305397822937405,
+      "rerun": 0.7305397822937405,
+      "absolute_tolerance": 0.001
+    },
+    {
+      "track": "public",
+      "model": "logistic_sigmoid",
+      "metric": "average_precision",
+      "reference": 0.4861371783065922,
+      "rerun": 0.4861371783065922,
+      "absolute_tolerance": 0.001
+    },
+    {
+      "track": "public",
+      "model": "logistic_sigmoid",
+      "metric": "brier",
+      "reference": 0.14903211286368484,
+      "rerun": 0.14903211286368484,
+      "absolute_tolerance": 0.0001
+    },
+    {
+      "track": "public",
+      "model": "logistic_sigmoid",
+      "metric": "log_loss",
+      "reference": 0.4692743736949096,
+      "rerun": 0.4692743736949096,
+      "absolute_tolerance": 0.0001
+    },
+    {
+      "track": "public",
+      "model": "hist_gradient_boosting",
+      "metric": "roc_auc",
+      "reference": 0.7660911129685114,
+      "rerun": 0.7660911129685114,
+      "absolute_tolerance": 0.001
+    },
+    {
+      "track": "public",
+      "model": "hist_gradient_boosting",
+      "metric": "average_precision",
+      "reference": 0.5442360104123856,
+      "rerun": 0.5442360104123856,
+      "absolute_tolerance": 0.001
+    },
+    {
+      "track": "public",
+      "model": "hist_gradient_boosting",
+      "metric": "brier",
+      "reference": 0.1399648441843302,
+      "rerun": 0.1399648441843302,
+      "absolute_tolerance": 0.0001
+    },
+    {
+      "track": "public",
+      "model": "hist_gradient_boosting",
+      "metric": "log_loss",
+      "reference": 0.44500153278775284,
+      "rerun": 0.44500153278775284,
+      "absolute_tolerance": 0.0001
+    },
+    {
+      "track": "public",
+      "model": "hist_gradient_boosting_sigmoid",
+      "metric": "roc_auc",
+      "reference": 0.7660911129685114,
+      "rerun": 0.7660911129685114,
+      "absolute_tolerance": 0.001
+    },
+    {
+      "track": "public",
+      "model": "hist_gradient_boosting_sigmoid",
+      "metric": "average_precision",
+      "reference": 0.5442360104123856,
+      "rerun": 0.5442360104123856,
+      "absolute_tolerance": 0.001
+    },
+    {
+      "track": "public",
+      "model": "hist_gradient_boosting_sigmoid",
+      "metric": "brier",
+      "reference": 0.1398071709223299,
+      "rerun": 0.1398071709223299,
+      "absolute_tolerance": 0.0001
+    },
+    {
+      "track": "public",
+      "model": "hist_gradient_boosting_sigmoid",
+      "metric": "log_loss",
+      "reference": 0.44424789193909325,
+      "rerun": 0.44424789193909325,
+      "absolute_tolerance": 0.0001
+    }
+  ],
+  "synthetic_policy_and_booking_counts": "matched",
+  "synthetic_npv_absolute_tolerance_gbp": 0.02,
+  "fraud_confusion_counts": "matched",
+  "scope": "fixed data/dependencies/seeds; not a different population or training split"
+}
