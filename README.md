@@ -13,7 +13,7 @@ A reproducible analyst portfolio project: **public next-month credit-default mod
 - **Downside retained:** the assumed recession reduced the selected policy's frozen-book NPV from about **£738,433 to £172,442**. A cheaper competitor reduced simulated new-business take-up. The rate selected is at the grid boundary: no real-world optimum is identified.
 - **66 tests pass locally**, including cash-flow conservation, exhaustive default-path valuation, Monte Carlo checks, leakage guards, SQL/data integrity, API validation and **49 JavaScript/Python calculator parity cases**. Counts describe this suite, not a security or credit-model certification.
 
-[Interactive report](reports/report.html) · [One-page decision memo](reports/Decision_Memo.pdf) · [Full results](reports/summary.json) · [Learning guide](docs/INTERVIEW_GUIDE.md) · [Claim boundaries](docs/EVIDENCE_MAP.md)
+[Interactive report](reports/report.html) · [One-page decision memo](reports/Decision_Memo.pdf) · [Full results](reports/summary.json) · [Claim boundaries](docs/EVIDENCE_MAP.md)
 
 The self-contained `reports/report.html` opens locally with charts and a browser calculator; no server, customer data or paid API is needed. A local FastAPI equivalent is included for a product-team handoff. There is no Zable affiliation or client deployment. The project was developed with AI coding assistance; code/tests do not independently establish the owner's unaided knowledge.
 
@@ -93,12 +93,11 @@ Stress outputs distinguish **re-underwriting new business** from **holding alrea
 | `reports/sql_reconciliation.json` | Portfolio totals, calibration bands and integrity checks |
 | `src/creditlab/economics.py` | Payment schedule, expected/realised cash flows and break-even PD |
 | `src/creditlab/calculator.mjs` | Standalone browser implementation, checked against Python |
-| `docs/INTERVIEW_GUIDE.md` | Explain decisions, reproduce a result and practise cases |
 | `docs/IMPLEMENTATION_HANDOFF.md` | An example product/data-team handoff, not delivered client work |
 
 ## Limits that matter
 
-A project creates inspectable evidence; it does not supply commercial lending tenure, real economic forecasts, observed price elasticity, validated fraud detection, a live business A/B experiment or independent case-interview performance. Demographic exclusion does not remove proxies. Bootstrap intervals condition on the fixed split/model/simulator, not uncertainty in real UK demand or recoveries. Historical-label meaning and data distribution limit any transfer. A higher price can change affordability/default behaviour in ways this simulator does not identify. Treat a grid-boundary price solution as an assumption challenge, not a pricing recommendation.
+A project creates inspectable evidence; it does not supply commercial lending tenure, real economic forecasts, observed price elasticity, validated fraud detection, or a live business A/B experiment. Demographic exclusion does not remove proxies. Bootstrap intervals condition on the fixed split/model/simulator, not uncertainty in real UK demand or recoveries. Historical-label meaning and data distribution limit any transfer. A higher price can change affordability/default behaviour in ways this simulator does not identify. Treat a grid-boundary price solution as an assumption challenge, not a pricing recommendation.
 
 ## Data attribution and sources
 
